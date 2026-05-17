@@ -1,0 +1,22 @@
+## Interface: 120005
+## Title: Pet Roamer
+## Notes: Weekly round-the-game pet route. Builds the shortest path through every dungeon, vendor, weekly, and wild pet you still need.
+## Author: Nicole Hall
+## Version: 1.1.0
+## X-Curse-Project-ID: 0
+## X-License: GPL-3.0
+## X-Website: https://github.com/your-username/PetRoamer
+## SavedVariables: PetRoamerDB
+## SavedVariablesPerCharacter: PetRoamerCharDB
+## OptionalDeps: TomTom, BattlePetCompletionist, BattlePetCompletionist_PetData
+## IconTexture: Interface\Icons\INV_Pet_Achievement_CaptureWildPet
+
+Core.lua
+PetDatabase.lua
+Collection.lua
+Router.lua
+Waypoints.lua
+MapOverlay.lua
+HUD.lua
+UI.lua
+SlashCommands.lua

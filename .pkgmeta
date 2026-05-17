@@ -1,0 +1,25 @@
+# CurseForge / WoWInterface packager config for Pet Roamer
+# https://wowace.gitbook.io/wowace-documentation/development/git-repositories/automatic-packaging
+package-as: PetRoamer
+
+# We don't depend on any libraries that need embedding; everything's first-party Lua.
+
+# Files we don't want shipped to end-users
+ignore:
+  - .github
+  - .gitignore
+  - .pkgmeta
+  - README.md
+  - CHANGELOG.md
+
+# Move docs into the package as plain text instead of stripping them
+move-folders:
+  PetRoamer/README.md: README.md
+  PetRoamer/CHANGELOG.md: CHANGELOG.md
+  PetRoamer/LICENSE: LICENSE
+
+# Tag generation: tags drive the version number that appears in-game
+# (the packager replaces @project-version@ in the .toc at build time)
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
